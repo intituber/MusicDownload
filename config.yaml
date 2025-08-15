@@ -1,0 +1,19 @@
+name: MusicHaos
+version: 1.0
+slug: musichaos
+description: Self-hosted web app to download Spotify and YouTube playlists
+arch:
+  - amd64
+  - armv7
+  - armhf
+  - aarch64
+startup: services
+boot: auto
+host_network: false
+homeassistant: "2023.1.0"
+options:
+  admin_username: admin
+  admin_password: contraseña
+schema:
+  admin_username: str
+  admin_password: str
