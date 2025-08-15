@@ -1,0 +1,24 @@
+name: MusicHaos
+version: "1.0.0"
+slug: musichaos
+description: "Descarga playlists (Spotify/YouTube) vía PlaylistDL"
+url: "https://github.com/intituber/musichaos-addon"
+arch:
+  - amd64
+  - aarch64
+startup: services
+boot: auto
+ports:
+  5000/tcp: 4827
+map:
+  - share:rw
+options:
+  admin_username: "admin"
+  admin_password: "changeme"
+  audio_download_path: "/share/musichaos"
+  cleanup_interval: 300
+schema:
+  admin_username: str
+  admin_password: str
+  audio_download_path: str
+  cleanup_interval: int
